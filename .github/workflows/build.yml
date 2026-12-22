@@ -1,15 +1,8 @@
 name: Build RSDKv5 + U
 
 on:
+  workflow_dispatch:
   push:
-    paths:
-      - android/**
-      - dependencies/**
-      - RSDKv5/**
-      - RSDKv5U/**
-      - platforms/**
-      - .github/workflows/build.yml
-      - CMakeLists.txt
     branches:
       - master
 
